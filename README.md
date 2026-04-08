@@ -5,7 +5,7 @@ Este repositorio contiene el desarrollo del nodo de odometría `OdomSerialPublis
 ## Descripción
 El script `odom.py` es un nodo desarrollado íntegramente en Python encargado de procesar los datos de bajo nivel provenientes del hardware del robot y calcular su odometría. 
 
-Implementa un modelo cinemático de Ackermann para un vehículo autónomo. Lee la velocidad lineal y el ángulo de dirección desde un microcontrolador (Teensy 3.2) a través del puerto serie, calcula la integración temporal para obtener la posición $(x, y)$ y la orientación $(\theta)$, y publica el mensaje estándar de navegación.
+Implementa un modelo cinemático de Ackermann para un vehículo autónomo. Lee la velocidad lineal y el ángulo de dirección desde un microcontrolador (Teensy 3.2) a través del puerto serie, calcula la integración temporal para obtener la posición (x, y) y la orientación $(\theta)$, y publica el mensaje estándar de navegación.
 
 ## Hardware Soportado
 * **Microcontrolador:** Teensy 3.2 (o compatible basado en Arduino).
